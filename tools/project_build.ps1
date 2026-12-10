@@ -42,8 +42,7 @@ if($Action -eq 'pre') {
     $clockH=[IO.File]::ReadAllText((Join-Path $root 'src/smc_gen/general/r_cg_cgc.h'))
     if($clock -notmatch '_CGC_MAINOSC_16MHZ' -or $clock -notmatch '_CGC_CPU_CLK_SOURCE_CPLL1OUT' -or
        $clock -notmatch '_CGC_CPLLOUT_DIVIDER_4' -or $clockH -notmatch '_CGC_PLL1_DIVISION_RATIO\s+\(0x0000083BUL\)') {throw 'Generated CPU120 clock contract changed.'}
-    $timer=[IO.File]::ReadAllText((Join-Path $root 'src/smc_gen/Config_OSTM0/Config_OSTM0.h'))
-    if($timer -notmatch '_OSTM0_COMPARING_COUNTER\s+\(0x0000752FUL\)') {throw 'OSTM0 must retain the30000-clock1ms tick.'}
+    & (Join-Path $PSScriptRoot 'verify_timebase.ps1')
     $start=if($app){'APP_ENTRY/{0:X8},RESET/{1:X8},EIINTTBL.const/{2:X8},.const,.INIT_DSEC.const,.INIT_BSEC.const,.text,.data,RAM_READ.text/{3:X8}' -f $boot,($boot+0x200),($boot+0x400),($boot+0x1000)}else{'RESET/00000000,EIINTTBL.const/00000200,.const,.INIT_DSEC.const,.INIT_BSEC.const,.text,.data,RAM_READ.text,R_FCL_CODE_ROM.text,R_FCL_CONST.const,R_FCL_CODE_USRINT.text,R_FCL_CODE_USR.text,R_FCL_CODE_RAM.text,R_FCL_CODE_ROMRAM.text,R_FCL_CODE_RAM_EX_PROT.text/00000400'}
     $start+=if($app){',.data.R,.bss,.stack.bss/FEDD0000,READ_RAM.bss/FEDF7000'}else{',.data.R,.bss,R_FCL_DATA.bss,.stack.bss/FEDD0000,READ_RAM.bss/FEDF7000,FCL_RESERVED.bss/FEDF8000'}
     if($project.SelectSingleNode('//LinkOptionStart-0').InnerText -cne $start) {throw 'Linker layout does not match boot_layout.h; use tools/set_partition.ps1 explicitly.'}

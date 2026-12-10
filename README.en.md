@@ -12,6 +12,10 @@ The external crystal is 16 MHz, CPU clock is 120 MHz, and the paired Boot reserv
 - Boot-only `UserImage_UpdateActive(void)` is also empty. An active product update must block handoff.
 - ISP Tool and a Host bridge are not dependencies.
 
+- Timebase: with CPUCLK 120 MHz and `CKDIVMD=1`, OSTM0 uses CPUCLK_L 30 MHz; `CMP=29999` gives a nominal 1 ms period.
+- The paired Boot clock, CS+ OPBT0 bit12 and Smart Configurator CKDIVMD selection must agree.
+- After Smart Configurator generation, use CS+ Rebuild and confirm OSTM0 compare 29999.
+
 ## First use in CS+
 
 1. Open `Sample_Project_RH850_S4_Empty_Boot16K_app.mtpj` in CS+ for CC.

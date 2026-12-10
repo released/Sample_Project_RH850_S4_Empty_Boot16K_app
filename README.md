@@ -12,6 +12,10 @@
 - 僅 Boot 使用的 `UserImage_UpdateActive(void)` 也保留空白，產品更新中應阻擋交接。
 - 不依賴 ISP Tool 或 Host bridge。
 
+- 時基：CPUCLK 為 120 MHz、`CKDIVMD=1` 時，OSTM0 使用 CPUCLK_L 30 MHz；`CMP=29999` 對應標稱 1 ms。
+- 配對 Boot 時脈、CS+ 的 OPBT0 bit12 與 Smart Configurator 的 CKDIVMD 設定須一致。
+- Smart Configurator 重新產生後，在 CS+ 執行 Rebuild，核對 OSTM0 比較值為 29999。
+
 ## 在 CS+ 首次使用
 
 1. 在 CS+ for CC 開啟 `Sample_Project_RH850_S4_Empty_Boot16K_app.mtpj`。

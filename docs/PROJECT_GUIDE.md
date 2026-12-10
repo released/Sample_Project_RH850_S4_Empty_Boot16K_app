@@ -24,6 +24,10 @@ flowchart TD
     G --> A
 ```
 
+- 本配置採 `CKDIVMD=1`：CPUCLK 120 MHz，CPUCLK_L 30 MHz，OSTM0 比較值 29999，標稱週期 1 ms。
+- 配對 Boot、CS+ OPBT0 bit12 及 SC Clock 的 CKDIVMD 必須一致。重新產生後，在 CS+ Rebuild 核對 timer 設定。
+- 分頻依據：RH850/F1KH、F1KM 硬體手冊 R01UH0684EJ0130，Table12AB.1 與 Table44.22。
+
 ## 2. CS+ 建置與下載
 
 1. 在 CS+ for CC 開啟 `Sample_Project_RH850_S4_Empty_Boot16K_app.mtpj`。

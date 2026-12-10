@@ -442,13 +442,13 @@
     <configuration apiMode="FULL_API" id="70b063eb-7d32-4d7c-b027-c3b030c7052e" inuse="true" name="Config_OSTM0">
       <allocatable id="OSTM0">
         <osocket id="intOSTM" value="true" />
-        <isocket id="countClock" selection="Clock.cpuoutputl" value="6.0E7" />
+        <isocket id="countClock" selection="Clock.cpuoutputl" value="3.0E7" />
         <option enabled="true" id="OSTMModeSetting" selection="intervalTimerMode">
           <item id="intervalTimerMode" input="" vlaue="0" />
           <item id="freeRunningMode" input="" vlaue="0" />
         </option>
         <option enabled="true" id="comparingValue" selection="comparingValueText">
-          <item id="comparingValueText" input="1" vlaue="59999" />
+          <item id="comparingValueText" input="1" vlaue="29999" />
         </option>
         <option enabled="true" id="comparingValueUnit" selection="ms">
           <item id="ms" input="" vlaue="0" />
