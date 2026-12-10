@@ -1,0 +1,112 @@
+{
+  "schema": 1,
+  "project": "Sample_Project_RH850_S4_Empty_Boot16K_app",
+  "device": "R7F7016463AFP",
+  "role": "App",
+  "interface": "none",
+  "boot_reserved_bytes": 16384,
+  "partition_start": 16384,
+  "partition_capacity_bytes": 3129344,
+  "linked_program_bytes": 2094,
+  "linked_rom_data_bytes": 2068,
+  "linked_data_bytes": 4162,
+  "linked_address_span": 5700,
+  "remaining_partition_bytes": 3123644,
+  "partition_used_percent": 0.18,
+  "irq_entries": 512,
+  "flash_categories": [
+    {
+      "id": "fcl",
+      "bytes": 0,
+      "percent_of_span": 0.0
+    },
+    {
+      "id": "irq_table",
+      "bytes": 2048,
+      "percent_of_span": 35.93
+    },
+    {
+      "id": "startup",
+      "bytes": 838,
+      "percent_of_span": 14.7
+    },
+    {
+      "id": "flash_adapter",
+      "bytes": 0,
+      "percent_of_span": 0.0
+    },
+    {
+      "id": "flash_reader",
+      "bytes": 282,
+      "percent_of_span": 4.95
+    },
+    {
+      "id": "irq_support",
+      "bytes": 196,
+      "percent_of_span": 3.44
+    },
+    {
+      "id": "platform",
+      "bytes": 354,
+      "percent_of_span": 6.21
+    },
+    {
+      "id": "communication",
+      "bytes": 0,
+      "percent_of_span": 0.0
+    },
+    {
+      "id": "printf",
+      "bytes": 0,
+      "percent_of_span": 0.0
+    },
+    {
+      "id": "runtime",
+      "bytes": 176,
+      "percent_of_span": 3.09
+    },
+    {
+      "id": "application",
+      "bytes": 256,
+      "percent_of_span": 4.49
+    },
+    {
+      "id": "other",
+      "bytes": 12,
+      "percent_of_span": 0.21
+    },
+    {
+      "id": "gap",
+      "bytes": 1538,
+      "percent_of_span": 26.98
+    }
+  ],
+  "linked_ram_bytes": 6161,
+  "ram_sections": [
+    {
+      "name": ".bss",
+      "bytes": 17,
+      "percent_of_linked_ram": 0.28
+    },
+    {
+      "name": ".stack.bss",
+      "bytes": 2048,
+      "percent_of_linked_ram": 33.24
+    },
+    {
+      "name": "READ_RAM.bss",
+      "bytes": 4096,
+      "percent_of_linked_ram": 66.48
+    }
+  ],
+  "additional_cookie_reservation_bytes": 16,
+  "inputs": {
+    "map": "DefaultBuild/Sample_Project_RH850_S4_Empty_Boot16K_app.map",
+    "map_sha256": "72799eb7d73f89e721b797131b6ee4309206dd0f283948023fb327f7d7f3b29a",
+    "srecord": "DefaultBuild/Sample_Project_RH850_S4_Empty_Boot16K_app.mot",
+    "srecord_sha256": "b467235a169e1e7ab5c27e31217b97c156db1502497efd85e7c7abaa925632f3",
+    "image_summary_sha256": "e32a2ea1c4d11ba2c35536d62d7737842e9e961e31bec0e0a1ff0f2cff176049"
+  },
+  "basis": "ROM categories use actual S-record bytes and map section/module ranges. Gaps complete the occupied address span. RAM allocations are separate; rounded percentage totals may differ slightly from100%.",
+  "hardware_validated": false
+}

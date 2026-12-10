@@ -1,0 +1,493 @@
+<?xml version='1.0' encoding='utf-8'?>
+<smc>
+  <general version="2.0.0.0">
+    <configuration active="true" id="com.renesas.smc.toolchain.ccrh.configuration.release">
+      <property id="com.renesas.smc.service.project.buildArtefactType" values="com.renesas.smc.service.project.buildArtefactType.exe" />
+      <property id="com.renesas.smc.service.project.buildType" values="com.renesas.smc.service.project.buildType.release" />
+      <toolchain id="com.renesas.smc.toolchain.ccrh.toolchain.ccrh">
+        <option id="com.renesas.smc.toolchain.option.buildArtefactType" key="com.renesas.smc.toolchain.option.buildArtefactType.exe" />
+        <option id="com.renesas.smc.toolchain.option.rtos" key="com.renesas.smc.toolchain.option.rtos.none" />
+      </toolchain>
+    </configuration>
+    <platform id="R7F701646" />
+    <option id="board" value="user_board" />
+  </general>
+  <tool id="Clock">
+        <option enable="true" id="rlin_divider" selection="rlin_divider_1">
+            <Item enable="true" id="rlin_divider_1" type="SItem" />
+            <Item enable="true" id="rlin_divider_4" type="SItem" />
+            <Item enable="true" id="rlin_divider_8" type="SItem" />
+        </option>
+        <option enable="true" id="wdta_divider_count" selection="wdta_divider_128">
+            <Item enable="true" id="wdta_divider_1" type="SItem" />
+            <Item enable="true" id="wdta_divider_128" type="SItem" />
+        </option>
+        <option enable="true" id="iicoutput" selection="ppllckswitcher_iicoutput">
+            <Item enable="true" id="ppllckswitcher_iicoutput" type="SItem" />
+            <Item enable="true" id="disable_iicoutput" type="SItem" />
+        </option>
+        <option enable="true" id="hs_stop_mode" selection="hs_out_stop">
+            <Item enable="true" id="hs_out_stop" type="SItem" />
+            <Item enable="true" id="hs_out_continues" type="SItem" />
+        </option>
+        <option enable="false" id="rtca_stop_mode" selection="rtca_out_stop">
+            <Item enable="true" id="rtca_out_stop" type="SItem" />
+            <Item enable="true" id="rtca_out_continues" type="SItem" />
+        </option>
+        <option enable="true" id="ican_divider" selection="ican_divider_disable">
+            <Item enable="true" id="ican_divider_disable" type="SItem" />
+            <Item enable="true" id="ican_divider_1" type="SItem" />
+            <Item enable="true" id="ican_divider_2" type="SItem" />
+        </option>
+        <option enable="true" id="cpllckswitcher" selection="pll1_cpllckswitcher">
+            <Item enable="true" id="exclkswitcher_cpllckswitcher" type="SItem" />
+            <Item enable="true" id="main_cpllckswitcher" type="SItem" />
+            <Item enable="true" id="pll0_cpllckswitcher" type="SItem" />
+            <Item enable="true" id="pll1_cpllckswitcher" type="SItem" />
+        </option>
+        <option enable="true" id="rlinswitcher" selection="ppllckswitcher_rlinswitcher">
+            <Item enable="true" id="hs_rlinswitcher" type="SItem" />
+            <Item enable="true" id="main_rlinswitcher" type="SItem" />
+            <Item enable="true" id="ppllckswitcher_rlinswitcher" type="SItem" />
+            <Item enable="true" id="disable_rlinswitcher" type="SItem" />
+        </option>
+        <option enable="true" id="main" selection="main_start">
+            <Item enable="true" id="main_start" type="SItem" />
+        </option>
+        <option enable="false" id="hs" selection="hs_disable">
+            <Item enable="true" id="hs_disable" type="SItem" />
+        </option>
+        <option enable="true" id="cll0clk_divider" selection="cll0clk_divider_2">
+            <Item enable="true" id="cll0clk_divider_2" type="SItem" />
+            <Item enable="true" id="cll0clk_divider_3" type="SItem" />
+            <Item enable="true" id="cll0clk_divider_4" type="SItem" />
+            <Item enable="true" id="cll0clk_divider_6" type="SItem" />
+        </option>
+        <option enable="true" id="pll0switcher" selection="main_pll0switcher">
+            <Item enable="true" id="hs_pll0switcher" type="SItem" />
+            <Item enable="true" id="main_pll0switcher" type="SItem" />
+        </option>
+        <option enable="true" id="ckdivmd" selection="ckdivmd_1">
+            <Item enable="true" id="ckdivmd_1" type="SItem" />
+            <Item enable="true" id="ckdivmd_0" type="SItem" />
+        </option>
+        <option enable="true" id="tau_divider_count" selection="tau_divider_1">
+            <Item enable="true" id="tau_divider_1" type="SItem" />
+            <Item enable="true" id="tau_divider_2" type="SItem" />
+            <Item enable="true" id="tau_divider_4" type="SItem" />
+            <Item enable="true" id="tau_divider_8" type="SItem" />
+        </option>
+        <option enable="false" id="fout_divider_value" selection="fout_divider_value">
+            <Item enable="false" id="fout_divider_value" inputvalue="1" type="DItem" value="00000001" />
+        </option>
+        <option enable="true" id="rtca_divider" selection="rtca_divider_disable">
+            <Item enable="true" id="rtca_divider_1" type="SItem" />
+            <Item enable="true" id="rtca_divider_2" type="SItem" />
+            <Item enable="true" id="rtca_divider_4" type="SItem" />
+            <Item enable="true" id="rtca_divider_8" type="SItem" />
+            <Item enable="true" id="rtca_divider_disable" type="SItem" />
+        </option>
+        <option enable="true" id="exclkswitcher" selection="hs_exclkswitcher">
+            <Item enable="true" id="hs_exclkswitcher" type="SItem" />
+            <Item enable="true" id="ls_exclkswitcher" type="SItem" />
+        </option>
+        <option enable="false" id="cllclk_divider" selection="cllclk_divider_4">
+            <Item enable="true" id="cllclk_divider_4" type="SItem" />
+            <Item enable="true" id="cllclk_divider_6" type="SItem" />
+        </option>
+        <option enable="true" id="per2output" selection="ppllckswitcher_per2output">
+            <Item enable="true" id="ppllckswitcher_per2output" type="SItem" />
+            <Item enable="true" id="per2output_disable" type="SItem" />
+        </option>
+        <option enable="true" id="adca0_stop_mode" selection="adca0_out_stop">
+            <Item enable="true" id="adca0_out_stop" type="SItem" />
+            <Item enable="true" id="adca0_out_continues" type="SItem" />
+        </option>
+        <option enable="true" id="main_frequency" selection="main_frequency_16">
+            <Item enable="true" id="main_frequency_24" type="SItem" />
+            <Item enable="true" id="main_frequency_20" type="SItem" />
+            <Item enable="true" id="main_frequency_16" type="SItem" />
+            <Item enable="true" id="main_frequency_8" type="SItem" />
+        </option>
+        <option enable="true" id="adca0_divider_count" selection="adca0_divider_1">
+            <Item enable="true" id="adca0_divider_1" type="SItem" />
+            <Item enable="true" id="adca0_divider_2" type="SItem" />
+        </option>
+        <option enable="true" id="main_out_model" selection="main_out_stop">
+            <Item enable="true" id="main_out_stop" type="SItem" />
+            <Item enable="true" id="main_out_continues" type="SItem" />
+        </option>
+        <option enable="false" id="sub_status_time" selection="sub_status_time">
+            <Item enable="true" id="sub_status_time" inputvalue="2.2" type="DItem" value="010C8E00" />
+        </option>
+        <option enable="true" id="rlin_out" selection="rlin_out_stop">
+            <Item enable="true" id="rlin_out_stop" type="SItem" />
+            <Item enable="true" id="rlin_out_continues" type="SItem" />
+        </option>
+        <option enable="true" id="adca1switcher" selection="disable_adca1switcher">
+            <Item enable="true" id="hs_adca1switcher" type="SItem" />
+            <Item enable="true" id="main_adca1switcher" type="SItem" />
+            <Item enable="true" id="ppllckswitcher_adca1switcher" type="SItem" />
+            <Item enable="true" id="disable_adca1switcher" type="SItem" />
+        </option>
+        <option enable="true" id="main_status_time" selection="main_status_time">
+            <Item enable="true" id="main_status_time" inputvalue="2.2" type="DItem" value="000044C0" />
+        </option>
+        <option enable="false" id="foutswitcher" selection="disable_foutswitcher">
+            <Item enable="true" id="sub_foutswitcher" type="SItem" />
+            <Item enable="true" id="hs_foutswitcher" type="SItem" />
+            <Item enable="true" id="ls_foutswitcher" type="SItem" />
+            <Item enable="true" id="main_foutswitcher" type="SItem" />
+            <Item enable="true" id="ppllckswitcher_foutswitcher" type="SItem" />
+            <Item enable="true" id="disable_foutswitcher" type="SItem" />
+        </option>
+        <option enable="true" id="rscaniso_out" selection="rscaniso_out_stop">
+            <Item enable="true" id="rscaniso_out_stop" type="SItem" />
+            <Item enable="true" id="rscaniso_out_continues" type="SItem" />
+        </option>
+        <option enable="true" id="pll1sourceswitcher" selection="main_pll1sourceswitcher">
+            <Item enable="true" id="hs_pll1sourceswitcher" type="SItem" />
+            <Item enable="true" id="main_pll1sourceswitcher" type="SItem" />
+        </option>
+        <option enable="true" id="freqenecy_med_cyc" selection="freqenecy_med_cyc_10">
+            <Item enable="true" id="freqenecy_med_cyc_10" type="SItem" />
+            <Item enable="true" id="freqenecy_med_cyc_12" type="SItem" />
+            <Item enable="true" id="freqenecy_med_cyc_18" type="SItem" />
+            <Item enable="true" id="freqenecy_med_cyc_20" type="SItem" />
+            <Item enable="true" id="freqenecy_med_cyc_22" type="SItem" />
+            <Item enable="true" id="freqenecy_med_cyc_26" type="SItem" />
+            <Item enable="true" id="freqenecy_med_cyc_28" type="SItem" />
+            <Item enable="true" id="freqenecy_med_cyc_30" type="SItem" />
+            <Item enable="true" id="freqenecy_med_cyc_34" type="SItem" />
+            <Item enable="true" id="freqenecy_med_cyc_38" type="SItem" />
+            <Item enable="true" id="freqenecy_med_cyc_40" type="SItem" />
+            <Item enable="true" id="freqenecy_med_cyc_44" type="SItem" />
+            <Item enable="true" id="freqenecy_med_cyc_50" type="SItem" />
+            <Item enable="true" id="freqenecy_med_cyc_56" type="SItem" />
+            <Item enable="true" id="freqenecy_med_cyc_58" type="SItem" />
+            <Item enable="true" id="freqenecy_med_cyc_60" type="SItem" />
+            <Item enable="true" id="freqenecy_med_cyc_62" type="SItem" />
+            <Item enable="true" id="freqenecy_med_cyc_66" type="SItem" />
+            <Item enable="true" id="freqenecy_med_cyc_72" type="SItem" />
+            <Item enable="true" id="freqenecy_med_cyc_76" type="SItem" />
+            <Item enable="true" id="freqenecy_med_cyc_80" type="SItem" />
+            <Item enable="true" id="freqenecy_med_cyc_84" type="SItem" />
+            <Item enable="true" id="freqenecy_med_cyc_86" type="SItem" />
+            <Item enable="true" id="freqenecy_med_cyc_100" type="SItem" />
+            <Item enable="true" id="freqenecy_med_cyc_120" type="SItem" />
+            <Item enable="true" id="freqenecy_med_cyc_126" type="SItem" />
+            <Item enable="true" id="freqenecy_med_cyc_134" type="SItem" />
+            <Item enable="true" id="freqenecy_med_cyc_150" type="SItem" />
+            <Item enable="true" id="freqenecy_med_cyc_166" type="SItem" />
+            <Item enable="true" id="freqenecy_med_cyc_200" type="SItem" />
+            <Item enable="true" id="freqenecy_med_cyc_250" type="SItem" />
+            <Item enable="true" id="freqenecy_med_cyc_300" type="SItem" />
+        </option>
+        <option enable="true" id="wdta_stop_mode" selection="wdta_out_stop">
+            <Item enable="true" id="wdta_out_stop" type="SItem" />
+            <Item enable="true" id="wdta_out_continues" type="SItem" />
+        </option>
+        <option enable="false" id="adca1_divider" selection="adca1_divider_1">
+            <Item enable="true" id="adca1_divider_1" type="SItem" />
+            <Item enable="true" id="adca1_divider_2" type="SItem" />
+        </option>
+        <option enable="true" id="tauswitcher" selection="ppllckswitcher_tauswitcher">
+            <Item enable="true" id="hs_tauswitcher" type="SItem" />
+            <Item enable="true" id="ls_tauswitcher" type="SItem" />
+            <Item enable="true" id="main_tauswitcher" type="SItem" />
+            <Item enable="true" id="ppllckswitcher_tauswitcher" type="SItem" />
+            <Item enable="true" id="disable_tauswitcher" type="SItem" />
+        </option>
+        <option enable="true" id="rscanisoswitcher" selection="ppllckswitcher_rscanisoswitcher">
+            <Item enable="true" id="main_rscanisoswitcher" type="SItem" />
+            <Item enable="true" id="ppllckswitcher_rscanisoswitcher" type="SItem" />
+            <Item enable="true" id="disable_rscanisoswitcher" type="SItem" />
+        </option>
+        <option enable="false" id="sub_frequency" selection="sub_frequency_static">
+            <Item enable="true" id="sub_frequency_static" inputvalue="32.768" type="DItem" value="" />
+        </option>
+        <option enable="true" id="osc_source" selection="osc_osc_source">
+            <Item enable="true" id="osc_osc_source" type="SItem" />
+            <Item enable="true" id="osc_exclk_source" type="SItem" />
+        </option>
+        <option enable="true" id="csiswitcher" selection="ppllckswitcher_csiswitcher">
+            <Item enable="true" id="main_csiswitcher" type="SItem" />
+            <Item enable="true" id="hs_csiswitcher" type="SItem" />
+            <Item enable="true" id="ppllckswitcher_csiswitcher" type="SItem" />
+            <Item enable="true" id="disable_csiswitcher" type="SItem" />
+        </option>
+        <option enable="true" id="tau_stop_mode" selection="tau_out_stop">
+            <Item enable="true" id="tau_out_stop" type="SItem" />
+            <Item enable="true" id="tau_out_continues" type="SItem" />
+        </option>
+        <option enable="false" id="ican_out" selection="ican_out_stop">
+            <Item enable="true" id="ican_out_stop" type="SItem" />
+            <Item enable="true" id="ican_out_continues" type="SItem" />
+        </option>
+        <option enable="true" id="pll1" selection="pll1_start">
+            <Item enable="true" id="pll1_start" type="SItem" />
+        </option>
+        <option enable="false" id="fout_out" selection="fout_out_stop">
+            <Item enable="true" id="fout_out_stop" type="SItem" />
+            <Item enable="true" id="fout_out_continues" type="SItem" />
+        </option>
+        <option enable="true" id="cpu_divider" selection="cpu_divider_1">
+            <Item enable="true" id="cpu_divider_1" type="SItem" />
+            <Item enable="true" id="cpu_divider_2" type="SItem" />
+            <Item enable="true" id="cpu_divider_4" type="SItem" />
+            <Item enable="true" id="cpu_divider_8" type="SItem" />
+        </option>
+        <option enable="true" id="freqenecy_mod_range" selection="freqenecy_mod_range_1">
+            <Item enable="true" id="freqenecy_mod_range_1" type="SItem" />
+            <Item enable="true" id="freqenecy_mod_range_2" type="SItem" />
+            <Item enable="true" id="freqenecy_mod_range_3" type="SItem" />
+            <Item enable="true" id="freqenecy_mod_range_5" type="SItem" />
+            <Item enable="true" id="freqenecy_mod_range_6" type="SItem" />
+            <Item enable="true" id="freqenecy_mod_range_8" type="SItem" />
+            <Item enable="true" id="freqenecy_mod_range_10" type="SItem" />
+            <Item enable="true" id="freqenecy_mod_range_4" type="SItem" />
+        </option>
+        <option enable="true" id="per1output" selection="ppllckswitcher_per1output">
+            <Item enable="true" id="ppllckswitcher_per1output" type="SItem" />
+            <Item enable="true" id="per1output_disable" type="SItem" />
+        </option>
+        <option enable="true" id="ppllckswitcher" selection="pll1_ppllckswitcher">
+            <Item enable="true" id="exclkswitcher_ppllckswitcher" type="SItem" />
+            <Item enable="true" id="main_ppllckswitcher" type="SItem" />
+            <Item enable="true" id="pll1_ppllckswitcher" type="SItem" />
+        </option>
+        <option enable="true" id="rtcaswitcher" selection="disable_rtcaswitcher">
+            <Item enable="true" id="main_rtcaswitcher" type="SItem" />
+            <Item enable="true" id="sub_rtcaswitcher" type="SItem" />
+            <Item enable="true" id="ls_rtcaswitcher" type="SItem" />
+            <Item enable="true" id="disable_rtcaswitcher" type="SItem" />
+        </option>
+        <option enable="true" id="adca0switcher" selection="ppllckswitcher_adca0switcher">
+            <Item enable="true" id="hs_adca0switcher" type="SItem" />
+            <Item enable="true" id="main_adca0switcher" type="SItem" />
+            <Item enable="true" id="ppllckswitcher_adca0switcher" type="SItem" />
+            <Item enable="true" id="disable_adca0switcher" type="SItem" />
+        </option>
+    </tool>
+    <tool id="Interrupt">
+    <Item generateEntity="true" generateFunction="false" id="TAUD0_INTTAUD0I0" interruptHandlerFlag="false" interruptHandlerName="eiint8" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="CSIH2_INTCSIH2IC_1" interruptHandlerFlag="false" interruptHandlerName="eiint8" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="TAUD0_INTTAUD0I2" interruptHandlerFlag="false" interruptHandlerName="eiint9" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="CSIH3_INTCSIH3IC_1" interruptHandlerFlag="false" interruptHandlerName="eiint9" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="TAUD0_INTTAUD0I4" interruptHandlerFlag="false" interruptHandlerName="eiint10" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="CSIH2_INTCSIH2IR_1" interruptHandlerFlag="false" interruptHandlerName="eiint10" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="TAUD0_INTTAUD0I6" interruptHandlerFlag="false" interruptHandlerName="eiint11" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="CSIH2_INTCSIH2IRE_1" interruptHandlerFlag="false" interruptHandlerName="eiint11" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="TAUD0_INTTAUD0I8" interruptHandlerFlag="false" interruptHandlerName="eiint12" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="CSIH2_INTCSIH2IJC_1" interruptHandlerFlag="false" interruptHandlerName="eiint12" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="TAUD0_INTTAUD0I10" interruptHandlerFlag="false" interruptHandlerName="eiint13" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="CSIH3_INTCSIH3IR_1" interruptHandlerFlag="false" interruptHandlerName="eiint13" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="TAUD0_INTTAUD0I12" interruptHandlerFlag="false" interruptHandlerName="eiint14" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="CSIH3_INTCSIH3IRE_1" interruptHandlerFlag="false" interruptHandlerName="eiint14" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="TAUD0_INTTAUD0I14" interruptHandlerFlag="false" interruptHandlerName="eiint15" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="CSIH3_INTCSIH3IJC_1" interruptHandlerFlag="false" interruptHandlerName="eiint15" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="TAPA0_INTTAPA0IPEK0" interruptHandlerFlag="false" interruptHandlerName="eiint16" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="CSIH1_INTCSIH1IC_1" interruptHandlerFlag="false" interruptHandlerName="eiint16" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="TAPA0_INTTAPA0IVLY0" interruptHandlerFlag="false" interruptHandlerName="eiint17" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="CSIH1_INTCSIH1IR_1" interruptHandlerFlag="false" interruptHandlerName="eiint17" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="ADCA0_INTADCA0I0" interruptHandlerFlag="false" interruptHandlerName="eiint18" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="ADCA0_INTADCA0I1" interruptHandlerFlag="false" interruptHandlerName="eiint19" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="ADCA0_INTADCA0I2" interruptHandlerFlag="false" interruptHandlerName="eiint20" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="CSIH0_INTCSIH0IJC_1" interruptHandlerFlag="false" interruptHandlerName="eiint20" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="Port_INTDCUTDI" interruptHandlerFlag="false" interruptHandlerName="eiint21" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="RCFDC0_INTRCANGERR0" interruptHandlerFlag="false" interruptHandlerName="eiint22" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="RCFDC0_INTRCANGRECC0" interruptHandlerFlag="false" interruptHandlerName="eiint23" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="RCFDC0_INTRCAN0ERR" interruptHandlerFlag="false" interruptHandlerName="eiint24" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="RCFDC0_INTRCAN0REC" interruptHandlerFlag="false" interruptHandlerName="eiint25" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="RCFDC0_INTRCAN0TRX" interruptHandlerFlag="false" interruptHandlerName="eiint26" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="CSIG0_INTCSIG0IC" interruptHandlerFlag="false" interruptHandlerName="eiint27" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="CSIH1_INTCSIH1IRE_1" interruptHandlerFlag="false" interruptHandlerName="eiint27" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="CSIG0_INTCSIG0IR" interruptHandlerFlag="false" interruptHandlerName="eiint28" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="CSIH1_INTCSIH1IJC_1" interruptHandlerFlag="false" interruptHandlerName="eiint28" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="CSIH0_INTCSIH0IC" interruptHandlerFlag="false" interruptHandlerName="eiint29" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="CSIH0_INTCSIH0IR" interruptHandlerFlag="false" interruptHandlerName="eiint30" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="CSIH0_INTCSIH0IRE" interruptHandlerFlag="false" interruptHandlerName="eiint31" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="CSIH0_INTCSIH0IJC" interruptHandlerFlag="false" interruptHandlerName="eiint32" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="ADCA0_INTADCA0I2_2" interruptHandlerFlag="false" interruptHandlerName="eiint32" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="Port_INTP0" interruptHandlerFlag="false" interruptHandlerName="eiint37" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="Port_INTP1" interruptHandlerFlag="false" interruptHandlerName="eiint38" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="Port_INTP2" interruptHandlerFlag="false" interruptHandlerName="eiint39" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="WDTA0_INTWDTA0" interruptHandlerFlag="false" interruptHandlerName="eiint40" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="WDTA1_INTWDTA1" interruptHandlerFlag="false" interruptHandlerName="eiint41" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="Port_INTP3" interruptHandlerFlag="false" interruptHandlerName="eiint43" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="Port_INTP4" interruptHandlerFlag="false" interruptHandlerName="eiint44" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="Port_INTP5" interruptHandlerFlag="false" interruptHandlerName="eiint45" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="Port_INTP10" interruptHandlerFlag="false" interruptHandlerName="eiint46" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="Port_INTP11" interruptHandlerFlag="false" interruptHandlerName="eiint47" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="TAUD0_INTTAUD0I1" interruptHandlerFlag="false" interruptHandlerName="eiint48" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="TAUD0_INTTAUD0I3" interruptHandlerFlag="false" interruptHandlerName="eiint49" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="TAUD0_INTTAUD0I5" interruptHandlerFlag="false" interruptHandlerName="eiint50" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="TAUD0_INTTAUD0I7" interruptHandlerFlag="false" interruptHandlerName="eiint51" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="TAUD0_INTTAUD0I9" interruptHandlerFlag="false" interruptHandlerName="eiint52" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="TAUD0_INTTAUD0I11" interruptHandlerFlag="false" interruptHandlerName="eiint53" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="TAUD0_INTTAUD0I13" interruptHandlerFlag="false" interruptHandlerName="eiint54" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="TAUD0_INTTAUD0I15" interruptHandlerFlag="false" interruptHandlerName="eiint55" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="ADCA0_INTADCA0ERR" interruptHandlerFlag="false" interruptHandlerName="eiint56" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="CSIG0_INTCSIG0IRE" interruptHandlerFlag="false" interruptHandlerName="eiint57" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="DMAC0_INTDMA0" interruptHandlerFlag="false" interruptHandlerName="eiint60" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="DMAC0_INTDMA1" interruptHandlerFlag="false" interruptHandlerName="eiint61" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="DMAC0_INTDMA2" interruptHandlerFlag="false" interruptHandlerName="eiint62" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="DMAC0_INTDMA3" interruptHandlerFlag="false" interruptHandlerName="eiint63" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="DMAC0_INTDMA4" interruptHandlerFlag="false" interruptHandlerName="eiint64" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="DMAC0_INTDMA5" interruptHandlerFlag="false" interruptHandlerName="eiint65" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="DMAC0_INTDMA6" interruptHandlerFlag="false" interruptHandlerName="eiint66" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="DMAC0_INTDMA7" interruptHandlerFlag="false" interruptHandlerName="eiint67" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="DMAC1_INTDMA8" interruptHandlerFlag="false" interruptHandlerName="eiint68" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="DMAC1_INTDMA9" interruptHandlerFlag="false" interruptHandlerName="eiint69" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="DMAC1_INTDMA10" interruptHandlerFlag="false" interruptHandlerName="eiint70" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="DMAC1_INTDMA11" interruptHandlerFlag="false" interruptHandlerName="eiint71" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="DMAC1_INTDMA12" interruptHandlerFlag="false" interruptHandlerName="eiint72" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="DMAC1_INTDMA13" interruptHandlerFlag="false" interruptHandlerName="eiint73" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="DMAC1_INTDMA14" interruptHandlerFlag="false" interruptHandlerName="eiint74" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="DMAC1_INTDMA15" interruptHandlerFlag="false" interruptHandlerName="eiint75" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="OSTM0_INTOSTM0" interruptHandlerFlag="true" interruptHandlerName="r_Config_OSTM0_interrupt" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="ENCA0_INTENCA0IOV" interruptHandlerFlag="false" interruptHandlerName="eiint85" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="ENCA0_INTENCA0IUD" interruptHandlerFlag="false" interruptHandlerName="eiint86" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="ENCA0_INTENCA0I0" interruptHandlerFlag="false" interruptHandlerName="eiint87" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="ENCA0_INTENCA0I1" interruptHandlerFlag="false" interruptHandlerName="eiint88" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="ENCA0_INTENCA0IEC" interruptHandlerFlag="false" interruptHandlerName="eiint89" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="KR0_INTKR0" interruptHandlerFlag="false" interruptHandlerName="eiint90" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="PWSA0_INTQFULL" interruptHandlerFlag="false" interruptHandlerName="eiint91" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="PWGA0-31_INTPWGAG00" interruptHandlerFlag="false" interruptHandlerName="eiint92" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="PWGA32-63_INTPWGAG01" interruptHandlerFlag="false" interruptHandlerName="eiint93" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="FACI_INTFLERR" interruptHandlerFlag="false" interruptHandlerName="eiint110" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="FACI_INTFLENDNM" interruptHandlerFlag="false" interruptHandlerName="eiint111" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="LPS0_INTCWEND" interruptHandlerFlag="false" interruptHandlerName="eiint112" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="RCFDC0_INTRCAN1ERR" interruptHandlerFlag="false" interruptHandlerName="eiint113" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="RCFDC0_INTRCAN1REC" interruptHandlerFlag="false" interruptHandlerName="eiint114" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="RCFDC0_INTRCAN1TRX" interruptHandlerFlag="false" interruptHandlerName="eiint115" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="CSIH1_INTCSIH1IC" interruptHandlerFlag="false" interruptHandlerName="eiint116" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="TAPA0_INTTAPA0IPEK0_2" interruptHandlerFlag="false" interruptHandlerName="eiint116" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="CSIH1_INTCSIH1IR" interruptHandlerFlag="false" interruptHandlerName="eiint117" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="TAPA0_INTTAPA0IVLY0_2" interruptHandlerFlag="false" interruptHandlerName="eiint117" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="CSIH1_INTCSIH1IRE" interruptHandlerFlag="false" interruptHandlerName="eiint118" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="CSIG0_INTCSIG0IC_2" interruptHandlerFlag="false" interruptHandlerName="eiint118" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="CSIH1_INTCSIH1IJC" interruptHandlerFlag="false" interruptHandlerName="eiint119" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="CSIG0_INTCSIG0IR_2" interruptHandlerFlag="false" interruptHandlerName="eiint119" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="Port_INTP6" interruptHandlerFlag="false" interruptHandlerName="eiint128" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="Port_INTP7" interruptHandlerFlag="false" interruptHandlerName="eiint129" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="Port_INTP8" interruptHandlerFlag="false" interruptHandlerName="eiint130" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="Port_INTP12" interruptHandlerFlag="false" interruptHandlerName="eiint131" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="CSIH2_INTCSIH2IC" interruptHandlerFlag="false" interruptHandlerName="eiint132" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="TAUD0_INTTAUD0I0_2" interruptHandlerFlag="false" interruptHandlerName="eiint132" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="CSIH2_INTCSIH2IR" interruptHandlerFlag="false" interruptHandlerName="eiint133" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="TAUD0_INTTAUD0I4_2" interruptHandlerFlag="false" interruptHandlerName="eiint133" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="CSIH2_INTCSIH2IRE" interruptHandlerFlag="false" interruptHandlerName="eiint134" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="TAUD0_INTTAUD0I6_2" interruptHandlerFlag="false" interruptHandlerName="eiint134" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="CSIH2_INTCSIH2IJC" interruptHandlerFlag="false" interruptHandlerName="eiint135" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="TAUD0_INTTAUD0I8_2" interruptHandlerFlag="false" interruptHandlerName="eiint135" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="TAUB0_INTTAUB0I0" interruptHandlerFlag="false" interruptHandlerName="eiint142" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="TAUB0_INTTAUB0I1" interruptHandlerFlag="false" interruptHandlerName="eiint143" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="TAUB0_INTTAUB0I2" interruptHandlerFlag="false" interruptHandlerName="eiint144" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="TAUB0_INTTAUB0I3" interruptHandlerFlag="false" interruptHandlerName="eiint145" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="TAUB0_INTTAUB0I4" interruptHandlerFlag="false" interruptHandlerName="eiint146" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="TAUB0_INTTAUB0I5" interruptHandlerFlag="false" interruptHandlerName="eiint147" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="TAUB0_INTTAUB0I6" interruptHandlerFlag="false" interruptHandlerName="eiint148" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="TAUB0_INTTAUB0I7" interruptHandlerFlag="false" interruptHandlerName="eiint149" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="TAUB0_INTTAUB0I8" interruptHandlerFlag="false" interruptHandlerName="eiint150" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="TAUB0_INTTAUB0I9" interruptHandlerFlag="false" interruptHandlerName="eiint151" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="TAUB0_INTTAUB0I10" interruptHandlerFlag="false" interruptHandlerName="eiint152" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="TAUB0_INTTAUB0I11" interruptHandlerFlag="false" interruptHandlerName="eiint153" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="TAUB0_INTTAUB0I12" interruptHandlerFlag="false" interruptHandlerName="eiint154" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="TAUB0_INTTAUB0I13" interruptHandlerFlag="false" interruptHandlerName="eiint155" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="TAUB0_INTTAUB0I14" interruptHandlerFlag="false" interruptHandlerName="eiint156" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="TAUB0_INTTAUB0I15" interruptHandlerFlag="false" interruptHandlerName="eiint157" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="CSIH3_INTCSIH3IC" interruptHandlerFlag="false" interruptHandlerName="eiint158" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="TAUD0_INTTAUD0I2_2" interruptHandlerFlag="false" interruptHandlerName="eiint158" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="CSIH3_INTCSIH3IR" interruptHandlerFlag="false" interruptHandlerName="eiint159" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="TAUD0_INTTAUD0I10_2" interruptHandlerFlag="false" interruptHandlerName="eiint159" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="CSIH3_INTCSIH3IRE" interruptHandlerFlag="false" interruptHandlerName="eiint160" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="TAUD0_INTTAUD0I12_2" interruptHandlerFlag="false" interruptHandlerName="eiint160" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="CSIH3_INTCSIH3IJC" interruptHandlerFlag="false" interruptHandlerName="eiint161" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="TAUD0_INTTAUD0I14_2" interruptHandlerFlag="false" interruptHandlerName="eiint161" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="Port_INTP13" interruptHandlerFlag="false" interruptHandlerName="eiint206" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="RTCA0_INTRTCA01S" interruptHandlerFlag="false" interruptHandlerName="eiint209" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="RTCA0_INTRTCA0AL" interruptHandlerFlag="false" interruptHandlerName="eiint210" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="RTCA0_INTRTCA0R" interruptHandlerFlag="false" interruptHandlerName="eiint211" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="RCFDC0_INTRCAN2ERR" interruptHandlerFlag="false" interruptHandlerName="eiint217" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="RCFDC0_INTRCAN2REC" interruptHandlerFlag="false" interruptHandlerName="eiint218" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="RCFDC0_INTRCAN2TRX" interruptHandlerFlag="false" interruptHandlerName="eiint219" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="RCFDC0_INTRCAN3ERR" interruptHandlerFlag="false" interruptHandlerName="eiint220" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="RCFDC0_INTRCAN3REC" interruptHandlerFlag="false" interruptHandlerName="eiint221" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="RCFDC0_INTRCAN3TRX" interruptHandlerFlag="false" interruptHandlerName="eiint222" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="RCFDC0_INTRCAN4ERR" interruptHandlerFlag="false" interruptHandlerName="eiint272" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="RCFDC0_INTRCAN4REC" interruptHandlerFlag="false" interruptHandlerName="eiint273" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="RCFDC0_INTRCAN4TRX" interruptHandlerFlag="false" interruptHandlerName="eiint274" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="RCFDC0_INTRCAN5ERR" interruptHandlerFlag="false" interruptHandlerName="eiint287" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="RCFDC0_INTRCAN5REC" interruptHandlerFlag="false" interruptHandlerName="eiint288" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="RCFDC0_INTRCAN5TRX" interruptHandlerFlag="false" interruptHandlerName="eiint289" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="RSENT0_INTSENT0SI" interruptHandlerFlag="false" interruptHandlerName="eiint347" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="RSENT0_INTSENT0RI" interruptHandlerFlag="false" interruptHandlerName="eiint348" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="RSENT1_INTSENT1SI" interruptHandlerFlag="false" interruptHandlerName="eiint349" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="RSENT1_INTSENT1RI" interruptHandlerFlag="false" interruptHandlerName="eiint350" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="LPS0_INTDPE" interruptHandlerFlag="false" interruptHandlerName="eiint356" oSManagementInterrupt="false" priority="15" />
+    <Item generateEntity="true" generateFunction="false" id="LPS0_INTAPE" interruptHandlerFlag="false" interruptHandlerName="eiint357" oSManagementInterrupt="false" priority="15" />
+  </tool>
+  <tool id="Pins" version="1.0.1.0">
+    <pinItem allocation="" comments="" direction="None" id="RLIN30TX" isUsedBySoftware="false" locked="false" operationMode="" status="0" />
+    <pinItem allocation="" comments="" direction="None" id="RLIN30RX" isUsedBySoftware="false" locked="false" operationMode="" status="0" />
+    <pinItem allocation="" comments="" direction="None" id="RIIC0SCL" isUsedBySoftware="false" locked="false" operationMode="" status="0" />
+    <pinItem allocation="" comments="" direction="None" id="RIIC0SDA" isUsedBySoftware="false" locked="false" operationMode="" status="0" />
+    </tool>
+  <tool id="Summary" version="1.0.0.0">
+    <option id="com.renesas.smc.code.path" value="src\smc_gen" />
+    <option id="com.renesas.smc.code.type" value="Normal Folder" />
+  </tool>
+  <tool id="SWComponent" version="1.0.0.0">
+    <configuration apiMode="FULL_API" id="70b063eb-7d32-4d7c-b027-c3b030c7052e" inuse="true" name="Config_OSTM0">
+      <allocatable id="OSTM0">
+        <osocket id="intOSTM" value="true" />
+        <isocket id="countClock" selection="Clock.cpuoutputl" value="6.0E7" />
+        <option enabled="true" id="OSTMModeSetting" selection="intervalTimerMode">
+          <item id="intervalTimerMode" input="" vlaue="0" />
+          <item id="freeRunningMode" input="" vlaue="0" />
+        </option>
+        <option enabled="true" id="comparingValue" selection="comparingValueText">
+          <item id="comparingValueText" input="1" vlaue="59999" />
+        </option>
+        <option enabled="true" id="comparingValueUnit" selection="ms">
+          <item id="ms" input="" vlaue="0" />
+          <item id="us" input="" vlaue="0" />
+          <item id="ns" input="" vlaue="0" />
+          <item id="count" input="" vlaue="0" />
+        </option>
+        <option enabled="true" id="interruptEnable" selection="enable">
+          <item id="enable" input="" vlaue="0" />
+          <item id="disable" input="" vlaue="0" />
+        </option>
+        <option enabled="true" id="enableInterruptWhenCounting" selection="enable">
+          <item id="enable" input="" vlaue="0" />
+          <item id="disable" input="" vlaue="0" />
+        </option>
+        <option enabled="true" id="priority" selection="Level15">
+          <item id="Level0" input="" vlaue="0" />
+          <item id="Level1" input="" vlaue="0" />
+          <item id="Level2" input="" vlaue="0" />
+          <item id="Level3" input="" vlaue="0" />
+          <item id="Level4" input="" vlaue="0" />
+          <item id="Level5" input="" vlaue="0" />
+          <item id="Level6" input="" vlaue="0" />
+          <item id="Level7" input="" vlaue="0" />
+          <item id="Level8" input="" vlaue="0" />
+          <item id="Level9" input="" vlaue="0" />
+          <item id="Level10" input="" vlaue="0" />
+          <item id="Level11" input="" vlaue="0" />
+          <item id="Level12" input="" vlaue="0" />
+          <item id="Level13" input="" vlaue="0" />
+          <item id="Level14" input="" vlaue="0" />
+          <item id="Level15" input="" vlaue="0" />
+        </option>
+      </allocatable>
+      <component description="The OS Timer (OSTM) is function that operates a timer in the specified count direction (up/down) and generates an arbitrary interrupt." detailDescription="" display="OS Timer" id="com.renesas.smc.tools.swcomponent.codegenerator.rh850.ostm" version="1.6.0" />
+      <allocator channelLevel0="0" channelLevel1="" channelLevel2="" channelLevel3="" channelLevel4="" channelLevel5="" description="OSTM0" display="OSTM0" id="com.renesas.smc.tools.swcomponent.codegenerator.rh850.ostm.f1km.ostm0" type="">
+        <context />
+      </allocator>
+      <source description="Code generator components provide peripheral drivers with customized generated source geared towards small code size" display="Code Generator" id="com.renesas.smc.tools.swcomponent.codegenerator.source" />
+    </configuration>
+    </tool>
+</smc>
